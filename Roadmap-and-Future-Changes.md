@@ -1,5 +1,1 @@
-[ ] Add filter
-[ ] MAKE COLOR SCHEME BETTER
-[ ] Enhance UI
-[ ] Add better font [NORTH, SAN FRANSISCO OR PROXIMA NOVA]
-[ ] Change AppBar Actions Color
+1. Add filter to prevent people from seeing other peoples orders.
